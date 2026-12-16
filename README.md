@@ -194,7 +194,7 @@ Cuando un banco aprueba un préstamo que no se paga, pierde el dinero que prest�
 
 > **¿Qué características y comportamientos de los clientes, visibles antes de aprobar el préstamo, anticipan que no se pagará?**
 
-Usé el [dataset Berka (PKDD'99 Financial Dataset)](https://www.kaggle.com/search?q=berka): datos reales y anonimizados de un banco checo (1993–1998), con 8 tablas relacionadas.
+Usé el [dataset Berka (PKDD'99 Financial Dataset)](https://www.kaggle.com/datasets/marceloventura/the-berka-dataset/data): datos reales y anonimizados de un banco checo (1993–1998), con 8 tablas relacionadas.
 
 | Tabla | Filas | Contenido |
 |---|---|---|
@@ -216,6 +216,8 @@ district ──< client ──< disp >── account ──< loan
 Los préstamos están clasificados como A (terminado y pagado), B (terminado sin pagar), C (vigente al corriente) y D (vigente con deuda). Los agrupé como **buenos (A + C)** y **malos (B + D)**: 76 de 682 préstamos son malos, una **tasa base de impago de 11.1%**, que es la referencia para cada segmento del análisis.
 
 El análisis siguió las **5 C del crédito**, el marco que usan los bancos para evaluar a quién prestar, avanzando del dato más cercano al préstamo al más indirecto: (1) explorar y limpiar los datos, (2) analizar las características del préstamo, (3) analizar el comportamiento de la cuenta antes del préstamo (*capacidad, historial y capital*), (4) analizar el perfil del cliente y su entorno económico (*condiciones*), y (5) combinar las señales más fuertes en un perfil de riesgo y simular su impacto en el negocio. La *garantía*, la quinta C, no está disponible en los datos.
+
+![Tasa de impago según el número de alertas de advertencia temprana](images/credit_risk_cover.png)
 
 **Alcance.** Dentro: tasas de impago por características del préstamo, comportamiento de la cuenta, perfil del cliente y entorno del distrito, y una vista final de riesgo. Fuera: modelos de machine learning, un dashboard completo y análisis de rentabilidad (el dataset no incluye tasas de interés).
 
