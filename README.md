@@ -39,6 +39,8 @@ The analysis followed the **5 Cs of credit**, the framework banks use to evaluat
 
 **Scope.** In scope: default rates by loan characteristics, account behavior, client profile and district context, and a final risk view. Out of scope: machine learning models, a full dashboard and profitability analysis (the dataset has no interest rates).
 
+![Tasa de impago según el número de alertas de advertencia temprana](images/credit_risk_cover.png)
+
 ### 2. My Contribution
 I was responsible for the full project: choosing the business problem and dataset, setting up the BigQuery environment, loading and troubleshooting the raw data, running and validating every query, interpreting the results, and documenting the process, findings and limitations. I worked with Claude (Anthropic) as a SQL mentor and analysis partner; see [section 6](#ai-en) for exactly how.
 
